@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+*.mp3
+*.mp4
+*.wav
+*.flac
+subtitles.json
